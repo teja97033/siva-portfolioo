@@ -1,0 +1,144 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║                                                                       ║
+║          SIVA TEJA REDDY - PORTFOLIO WEBSITE                         ║
+║          Professional Full-Stack React Portfolio                      ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+📦 PACKAGE CONTENTS:
+├── frontend/          React application (UI)
+├── backend/           FastAPI application (API)
+├── contracts.md       API integration guide
+└── README.md          Complete documentation
+
+🚀 QUICK START (3 STEPS):
+
+STEP 1: INSTALL DEPENDENCIES
+────────────────────────────────────────────────────────────────────
+
+Backend:
+  cd backend
+  python3 -m venv venv
+  source venv/bin/activate
+  pip install -r requirements.txt
+
+Frontend:
+  cd frontend
+  yarn install
+
+STEP 2: CONFIGURE ENVIRONMENT
+────────────────────────────────────────────────────────────────────
+
+Backend (.env):
+  MONGO_URL=mongodb://localhost:27017/
+  DB_NAME=portfolio_db
+
+Frontend (.env):
+  REACT_APP_BACKEND_URL=http://localhost:8001
+
+STEP 3: RUN THE APPLICATION
+────────────────────────────────────────────────────────────────────
+
+Terminal 1 (Backend):
+  cd backend
+  source venv/bin/activate
+  uvicorn server:app --reload --host 0.0.0.0 --port 8001
+
+Terminal 2 (Frontend):
+  cd frontend
+  yarn start
+
+✅ DONE! Visit http://localhost:3000
+
+───────────────────────────────────────────────────────────────────────
+
+📝 IMPORTANT CUSTOMIZATION STEPS:
+
+1. UPLOAD YOUR RESUME:
+   Replace: backend/static/resume/Siva_Teja_Reddy_Resume.pdf
+   With: Your actual resume PDF file
+
+2. UPDATE PERSONAL INFO:
+   Edit: frontend/src/data/mock.js
+   - Change name, email, phone, LinkedIn, GitHub
+   - Update about section text
+   - Modify education and certifications
+
+3. ADD YOUR PROJECTS:
+   Edit: frontend/src/data/mock.js
+   - Update the projects array
+   - Add GitHub URLs and live demo links
+   - Include your tech stack
+
+4. CUSTOMIZE EXPERIENCE:
+   Edit: frontend/src/data/mock.js
+   - Update work experience details
+   - Modify company names and dates
+   - Add your responsibilities
+
+───────────────────────────────────────────────────────────────────────
+
+🔧 AVAILABLE ENDPOINTS:
+
+Frontend:     http://localhost:3000
+Backend API:  http://localhost:8001
+API Docs:     http://localhost:8001/docs
+Health Check: http://localhost:8001/api/health
+
+───────────────────────────────────────────────────────────────────────
+
+📚 KEY FEATURES:
+
+✓ Professional monochrome design
+✓ Responsive (mobile, tablet, desktop)
+✓ Working contact form with MongoDB
+✓ Resume download functionality
+✓ 6 featured projects with filtering
+✓ 3 company work experience timeline
+✓ Skills categorization
+✓ Smooth animations and transitions
+
+───────────────────────────────────────────────────────────────────────
+
+🐛 TROUBLESHOOTING:
+
+Issue: MongoDB connection failed
+Fix: Install and start MongoDB:
+     sudo apt-get install mongodb
+     sudo systemctl start mongod
+
+Issue: Port 8001 already in use
+Fix: Kill existing process:
+     lsof -i :8001
+     kill -9 <PID>
+
+Issue: Frontend build errors
+Fix: Clear cache and reinstall:
+     rm -rf node_modules package-lock.json
+     yarn install
+
+───────────────────────────────────────────────────────────────────────
+
+📖 FULL DOCUMENTATION:
+
+See README.md for:
+- Complete setup instructions
+- Deployment guides
+- API documentation
+- Customization examples
+- Testing procedures
+
+───────────────────────────────────────────────────────────────────────
+
+💼 CONTACT:
+
+Siva Teja Reddy
+Email: sivateja12466@gmail.com
+LinkedIn: linkedin.com/in/dotnet09874
+GitHub: github.com/teja97033
+
+───────────────────────────────────────────────────────────────────────
+
+Built with ❤️ using Emergent AI
+
+╚═══════════════════════════════════════════════════════════════════════╝
